@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arvo - Building a specialized workation booking platform for remote workers and freelancers">
+    <title>Arvo - Building a Better World to Work From Anywhere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="home">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="#home">
+                        <img src="Assets/ArvoLogoBlackTransparent.png" alt="Arvo Logo" class="logo-img">
+                    </a>
+                </div>
+                
+                <!-- Navigation menu - loaded dynamically from menu.json -->
+                <nav class="nav">
+                    <ul class="nav-menu" id="navMenu">
+                        <!-- Menu items will be loaded via JavaScript -->
+                    </ul>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">BUILDING A BETTER WORLD TO WORK FROM ANYWHERE</h1>
+                <p class="hero-subtitle">
+                    Empowering remote workers and freelancers with curated workation experiences 
+                    that combine productivity with adventure.
+                </p>
+            </div>
+        </div>
+        <!-- Decorative gradient background -->
+        <div class="hero-gradient"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About Arvo</h2>
+                <div class="about-card">
+                    <p class="about-text">
+                        Arvo is currently in the early founding stage in building a 
+                        <strong>specialized workation booking platform</strong> designed to help 
+                        remote workers, freelancers, and companies find hotels that reliably offer 
+                        optimal working conditions.
+                    </p>
+                    <p class="about-text">
+                        Rather than depending on potentially vague hotel-provided information, the 
+                        platform will <strong>manually curate properties</strong> and add verified 
+                        details and features that go beyond standard datasets.
+                    </p>
+                    <p class="about-text">
+                        Our mission is to ensure that every workation is productive, comfortable, 
+                        and inspiring. We think where you work matters just as much as what you work on.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Placeholder) -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="contact-text">
+                    Interested in learning more about Arvo? We'd love to hear from you.
+                </p>
+                <a href="mailto:ben@myarvo.com" class="contact-email">CHECK IN</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Company info - loaded dynamically from footer.json -->
+                <div class="footer-section" id="footerCompany">
+                    <!-- Content loaded via JavaScript -->
+                </div>
+                
+                <!-- Founder info - loaded dynamically from footer.json -->
+                <div class="footer-section" id="footerFounder">
+                    <!-- Content loaded via JavaScript -->
+                </div>
+                
+                <!-- Links - loaded dynamically from footer.json -->
+                <div class="footer-section" id="footerLinks">
+                    <!-- Content loaded via JavaScript -->
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Arvo GmbH. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

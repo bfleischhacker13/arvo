@@ -1,0 +1,23 @@
+{
+  "company": {
+    "name": "Arvo GmbH",
+    "address": {
+      "street": "Arsenal 12",
+      "city": "1030 Vienna",
+      "country": "Austria"
+    }
+  },
+  "founder": {
+    "name": "Benedikt Fleischhacker",
+    "role": "Founder"
+  },
+  "contact": {
+    "email": "ben@myarvo.com"
+  },
+  "links": [
+    {
+      "label": "Impress",
+      "href": "impress.html"
+    }
+  ]
+}
