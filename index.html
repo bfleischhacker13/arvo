@@ -8,34 +8,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Assets/ArvoLogoBlack.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header" id="home">
-        <div class="container">
-            <div class="header-content">
-                <!-- Logo -->
-                <div class="logo">
-                    <a href="#home">
-                        <img src="Assets/ArvoLogoBlackTransparent.png" alt="Arvo Logo" class="logo-img">
-                    </a>
-                </div>
-                
-                <!-- Navigation menu - loaded dynamically from menu.json -->
-                <nav class="nav">
-                    <ul class="nav-menu" id="navMenu">
-                        <!-- Menu items will be loaded via JavaScript -->
-                    </ul>
-                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                </nav>
-            </div>
-        </div>
-    </header>
+    <div id="headerContainer"></div>
 
     <!-- Hero Section -->
     <section class="hero">
@@ -91,31 +68,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <!-- Company info - loaded dynamically from footer.json -->
-                <div class="footer-section" id="footerCompany">
-                    <!-- Content loaded via JavaScript -->
-                </div>
-                
-                <!-- Founder info - loaded dynamically from footer.json -->
-                <div class="footer-section" id="footerFounder">
-                    <!-- Content loaded via JavaScript -->
-                </div>
-                
-                <!-- Links - loaded dynamically from footer.json -->
-                <div class="footer-section" id="footerLinks">
-                    <!-- Content loaded via JavaScript -->
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Arvo GmbH. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <div id="footerContainer"></div>
 
     <!-- JavaScript -->
     <script src="script.js"></script>

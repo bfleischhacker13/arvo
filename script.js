@@ -8,7 +8,12 @@
 // ===================================
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Initialize all functionality
+    initPage();
+});
+
+async function initPage() {
+    await loadSharedLayout();
+    // Initialize all functionality that depends on shared layout
     initNavigation();
     loadMenuItems();
     loadFooterContent();
@@ -16,7 +21,86 @@ document.addEventListener('DOMContentLoaded', () => {
     initSmoothScrolling();
     initHeaderScroll();
     setCurrentYear();
-});
+}
+
+/**
+ * Load shared header and footer partials
+ */
+async function loadSharedLayout() {
+    await Promise.all([
+        loadPartial('headerContainer', 'partials/header.html'),
+        loadPartial('footerContainer', 'partials/footer.html')
+    ]);
+}
+
+/**
+ * Utility to fetch and inject partials
+ */
+async function loadPartial(containerId, partialPath) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+
+    try {
+        const response = await fetch(partialPath);
+        if (!response.ok) throw new Error(`Failed to load ${partialPath}`);
+        const html = await response.text();
+        container.innerHTML = html;
+    } catch (error) {
+        console.error(`Error loading partial ${partialPath}:`, error);
+        const fallbackHtml = getFallbackPartial(partialPath);
+        if (fallbackHtml) {
+            container.innerHTML = fallbackHtml;
+        }
+    }
+}
+
+/**
+ * Provide inline fallback markup when partial files cannot be fetched
+ */
+function getFallbackPartial(partialPath) {
+    if (partialPath.includes('header')) {
+        return `
+            <header class="header" id="home">
+                <div class="container">
+                    <div class="header-content">
+                        <div class="logo">
+                            <a href="index.html#home">
+                                <img src="Assets/ArvoLogoBlackTransparent.png" alt="Arvo Logo" class="logo-img">
+                            </a>
+                        </div>
+                        <nav class="nav">
+                            <ul class="nav-menu" id="navMenu"></ul>
+                            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+        `;
+    }
+
+    if (partialPath.includes('footer')) {
+        return `
+            <footer class="footer">
+                <div class="container">
+                    <div class="footer-content">
+                        <div class="footer-section" id="footerCompany"></div>
+                        <div class="footer-section" id="footerFounder"></div>
+                        <div class="footer-section" id="footerLinks"></div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p>&copy; <span id="currentYear"></span> Arvo GmbH. All rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        `;
+    }
+
+    return '';
+}
 
 // ===================================
 // Navigation Menu Loading
