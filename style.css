@@ -526,6 +526,19 @@ strong {
     color: var(--color-white);
 }
 
+.footer-brand {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+.footer-logo {
+    width: 64px;
+    height: auto;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.25));
+    flex-shrink: 0;
+}
+
 .footer-section ul {
     list-style: none;
 }
@@ -701,6 +714,16 @@ strong {
     .footer-content {
         grid-template-columns: 1fr;
         gap: var(--spacing-md);
+        justify-items: center;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+
+    .footer-brand {
+        flex-direction: column;
+        align-items: center;
     }
 }
 

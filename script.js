@@ -87,7 +87,10 @@ function getFallbackPartial(partialPath) {
             <footer class="footer">
                 <div class="container">
                     <div class="footer-content">
-                        <div class="footer-section" id="footerCompany"></div>
+                        <div class="footer-brand">
+                            <img src="Assets/ArvoLogoColor.png" alt="Arvo Logo" class="footer-logo">
+                            <div class="footer-section" id="footerCompany"></div>
+                        </div>
                         <div class="footer-section" id="footerFounder"></div>
                         <div class="footer-section" id="footerLinks"></div>
                     </div>
